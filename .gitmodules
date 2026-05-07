@@ -1,0 +1,7 @@
+[submodule "./tf-calendar-api"]
+    path = ./tf-calendar-api
+    url = https://github.com/ddryad/TF-Calendar
+
+[submodule "./tf-calendar-frontend"]
+    path = ./tf-calendar-frontend
+    url = https://github.com/Haroune07/TF-Calendar-Frontend
